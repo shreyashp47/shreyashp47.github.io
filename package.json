@@ -22,6 +22,6 @@
     "prerender:check": "node scripts/prerender.mjs --check"
   },
   "devDependencies": {
-    "serve": "^14.2.6"
+    "serve": "^14.2.8"
   }
 }
